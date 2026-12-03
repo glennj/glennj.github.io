@@ -9,6 +9,11 @@ markdown can be used for web page authoring.
 * [pharo smalltalk](https://github.com/glennj/exercism.io/blob/master/_!mentor_notes/pharo.md)
 * [tcl](https://github.com/glennj/exercism.io/blob/master/_!mentor_notes/tcl.md)
 
+[GNU docs](./gnu) for bash and gawk.
+
+### AI Coding Assistants
+
+Some thoughts about [my experiences is AI coding tools](./ai.md).
 
 ## Text processing
 
@@ -18,8 +23,6 @@ Notes about tools for
 * [useful CLI tools](./clitools.md)
 
 [Other stuff](./stuff.md)
-
-[GNU docs](./gnu)
 
 ---
 
