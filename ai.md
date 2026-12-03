@@ -2,21 +2,22 @@
 
 ## [Claude Code][claude]
 
-Using a Claude Pro subscription (CA$31 per month) with the Sonnet LLM has been quite successful.
+Using a Claude Pro subscription with the Sonnet LLM has been quite successful.
 The end products have been satisfactory, and I haven't come anywhere close to the subscription's limits.
 
 One downside: the tool does not fit nicely into VSCode:
 I'm flipping between Claude Code desktop app and VSCode.
+I _could_ run the `claude` CLI inside a VSCode terminal, but I prefer more screen real estate to interact with the AI.
 
 ## [Antigravity][antigravity]
 
 Google's coding tool.
 I actually forgot I'm already paying for this.
-I used it to create some Codemirror plugins (that Claude has subsequently rewritten)
+I used it to create some Codemirror plugins (that Jeremy's agents have subsequently rewritten)
 
 Let me experiment with using it to create a learning track for the Tcl track.
 
-...
+... time passes ...
 
 Looks on par with Claude so far.
 Two hours in, using the Gemini 4 Hydrogen model, which is kind of their "3rd tier" model (like Sonnet is for Claude).
@@ -33,7 +34,6 @@ I've used 11% of the 5-hour limit.
 One nice thing with Antigravity and the Google AI subscription: if I hit a limit using a Gemini model, I can switch over to a Claude model which has a separate usage pool.
 
 Similar to Claude Code: the Antigravity app is separate from VSCode.
-I could run the `agy` CLI inside a VSCode terminal (like I could do with the `claude` CLI), but I prefer more screen real estate.
 
 ## [Cline][cline]
 
@@ -91,11 +91,12 @@ A bunch of vibe-style back-and-forth to improve the instructions and the stub.
 
 2.5 hours later:
 
-* the 5-hr limit: 66%
+* the 5-hr limit: 99%
 * weekly limit: 80%
 * monthly limit: 90%
 
 I _might_ get through 1 more 5-hr session before I hit my monthly limit and have to wait for 3 weeks until it refreshes.
+But probably not.
 
 My impression with Cline is that the "open weight" models available are all frontier-type models, and are very token-hungry.
 
