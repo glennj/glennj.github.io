@@ -35,6 +35,21 @@ One nice thing with Antigravity and the Google AI subscription: if I hit a limit
 
 Similar to Claude Code: the Antigravity app is separate from VSCode.
 
+### Update: using Claude inside Antigravity
+
+I hit the weekly limit for the Gemini models.
+I've been automating the concept creation process, and have created about a dozen MoonScript concepts with exercises, as well as having created about 40 Tcl concepts.
+I got a lot of work done with Gemini 4 Hydrogen (mostly) and Carbon.
+But, in the middle of a create-concept job, after 6 days I hit the weekly limit.
+
+I switched over to Claude Sonnet 5.5 and instructed it to continue, which it did successfully.
+Then I started a new concept creation job.
+After 25 mins of Claude usage, the 5 hour limit was hit.
+That 25 mins consumed 50% of the weekly limit.
+
+So Google provides just enough Claude tokens to tidy up.
+It's not the (seemingly) bottomless well of Gemini usage.
+
 ## [Cline][cline]
 
 I have some experience using the Cline extension for VSCode.
